@@ -1,0 +1,72 @@
+.hero{
+    position: relative;
+}
+
+.hero img{
+    
+    object-fit: cover;
+}
+
+.hero-content{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  font-size: xx-large;
+}
+
+.early, {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #30B868;
+  padding: 6px 14px;
+  border-radius: 20px;  
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.hero-buttons{
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+
+.start{
+  background: #2aa66a;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  
+  display: inline-flex;          
+  align-items: center;           
+  gap: 10px;                    
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.start:hover{
+  background:#3ccf91 ;
+}
+
+
+.see{
+    display: flex;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+ align-items: center;
+ gap: 10px;
+}
+
+
+.after-hero{
+    text-align: center;
+}
+
